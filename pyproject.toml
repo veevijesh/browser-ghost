@@ -1,0 +1,22 @@
+[project]
+name = "browser-ghost"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "veevijesh", email = "vipasavijesh@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.15.0",
+    "browser-use==0.13.1",
+    "python-dotenv>=1.2.2",
+    "requests>=2.33.0",
+]
+
+[project.scripts]
+browser-ghost = "browser_ghost:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"

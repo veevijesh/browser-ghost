@@ -1,0 +1,267 @@
+{
+  "date": "2026-12-08T12:36:16",
+  "model": "gemini-3.5-flash-lite",
+  "fallback_model": "gemini-3.1-flash-lite",
+  "pass_rate": 75.0,
+  "passed": 15,
+  "wrong_answers": 5,
+  "crashes": 0,
+  "avg_steps": 3.8,
+  "avg_seconds": 54.0,
+  "by_skill": {
+    "compare": {
+      "passed": 10,
+      "total": 10
+    },
+    "count": {
+      "passed": 5,
+      "total": 5
+    },
+    "visual": {
+      "passed": 0,
+      "total": 5
+    }
+  },
+  "results": [
+    {
+      "id": "travel_cheapest_price",
+      "skill": "compare",
+      "expected": 23.21,
+      "answer": "£23.21",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 52.0,
+      "errors": 0
+    },
+    {
+      "id": "travel_book_count",
+      "skill": "count",
+      "expected": 11,
+      "answer": "11",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 39.0,
+      "errors": 0
+    },
+    {
+      "id": "travel_most_expensive_title",
+      "skill": "compare",
+      "expected": "a year in provence",
+      "answer": "A Year in Provence (Provence #1)",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 42.8,
+      "errors": 0
+    },
+    {
+      "id": "travel_first_book_rating",
+      "skill": "visual",
+      "expected": 2,
+      "answer": "Two",
+      "passed": false,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 4,
+      "seconds": 67.3,
+      "errors": 0
+    },
+    {
+      "id": "poetry_cheapest_price",
+      "skill": "compare",
+      "expected": 14.19,
+      "answer": "£14.19",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 4,
+      "seconds": 62.4,
+      "errors": 0
+    },
+    {
+      "id": "poetry_book_count",
+      "skill": "count",
+      "expected": 19,
+      "answer": "19",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 53.0,
+      "errors": 0
+    },
+    {
+      "id": "poetry_most_expensive_title",
+      "skill": "compare",
+      "expected": "slow states of collapse",
+      "answer": "Slow States of Collapse: Poems",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 4,
+      "seconds": 45.6,
+      "errors": 0
+    },
+    {
+      "id": "poetry_first_book_rating",
+      "skill": "visual",
+      "expected": 3,
+      "answer": "Three",
+      "passed": false,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 2,
+      "seconds": 35.9,
+      "errors": 0
+    },
+    {
+      "id": "music_cheapest_price",
+      "skill": "compare",
+      "expected": 12.36,
+      "answer": "£12.36",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 48.0,
+      "errors": 0
+    },
+    {
+      "id": "music_book_count",
+      "skill": "count",
+      "expected": 13,
+      "answer": "13",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 34.2,
+      "errors": 0
+    },
+    {
+      "id": "music_most_expensive_title",
+      "skill": "compare",
+      "expected": "our band could be your life",
+      "answer": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 44.1,
+      "errors": 0
+    },
+    {
+      "id": "music_first_book_rating",
+      "skill": "visual",
+      "expected": 5,
+      "answer": "Five",
+      "passed": false,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 4,
+      "seconds": 52.8,
+      "errors": 0
+    },
+    {
+      "id": "mystery_cheapest_price",
+      "skill": "compare",
+      "expected": 10.69,
+      "answer": "£10.69",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 6,
+      "seconds": 67.7,
+      "errors": 0
+    },
+    {
+      "id": "mystery_book_count",
+      "skill": "count",
+      "expected": 32,
+      "answer": "32",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 42.4,
+      "errors": 0
+    },
+    {
+      "id": "mystery_most_expensive_title",
+      "skill": "compare",
+      "expected": "boar island",
+      "answer": "Boar Island (Anna Pigeon)",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 7,
+      "seconds": 93.9,
+      "errors": 0
+    },
+    {
+      "id": "mystery_first_book_rating",
+      "skill": "visual",
+      "expected": 4,
+      "answer": "Three",
+      "passed": false,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 45.9,
+      "errors": 0
+    },
+    {
+      "id": "philosophy_cheapest_price",
+      "skill": "compare",
+      "expected": 15.94,
+      "answer": "£15.94",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 47.1,
+      "errors": 0
+    },
+    {
+      "id": "philosophy_book_count",
+      "skill": "count",
+      "expected": 11,
+      "answer": "11",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 56.6,
+      "errors": 0
+    },
+    {
+      "id": "philosophy_most_expensive_title",
+      "skill": "compare",
+      "expected": "the death of humanity",
+      "answer": "The Death of Humanity: and the Case for Life",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 47.9,
+      "errors": 0
+    },
+    {
+      "id": "philosophy_first_book_rating",
+      "skill": "visual",
+      "expected": 5,
+      "answer": "Five",
+      "passed": false,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 8,
+      "seconds": 101.7,
+      "errors": 0
+    }
+  ]
+}

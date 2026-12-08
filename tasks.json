@@ -1,0 +1,142 @@
+[
+  {
+    "id": "travel_cheapest_price",
+    "skill": "compare",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the price of the cheapest book in the Travel category?",
+    "expected": 23.21
+  },
+  {
+    "id": "travel_book_count",
+    "skill": "count",
+    "type": "number",
+    "task": "On books.toscrape.com, how many books are in the Travel category?",
+    "expected": 11
+  },
+  {
+    "id": "travel_most_expensive_title",
+    "skill": "compare",
+    "type": "text",
+    "task": "On books.toscrape.com, what is the title of the most expensive book in the Travel category?",
+    "expected": "a year in provence"
+  },
+  {
+    "id": "travel_first_book_rating",
+    "skill": "visual",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the star rating (1 to 5) of the book 'It's Only the Himalayas'?",
+    "expected": 2
+  },
+  {
+    "id": "poetry_cheapest_price",
+    "skill": "compare",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the price of the cheapest book in the Poetry category?",
+    "expected": 14.19
+  },
+  {
+    "id": "poetry_book_count",
+    "skill": "count",
+    "type": "number",
+    "task": "On books.toscrape.com, how many books are in the Poetry category?",
+    "expected": 19
+  },
+  {
+    "id": "poetry_most_expensive_title",
+    "skill": "compare",
+    "type": "text",
+    "task": "On books.toscrape.com, what is the title of the most expensive book in the Poetry category?",
+    "expected": "slow states of collapse"
+  },
+  {
+    "id": "poetry_first_book_rating",
+    "skill": "visual",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the star rating (1 to 5) of the book 'A Light in the Attic'?",
+    "expected": 3
+  },
+  {
+    "id": "music_cheapest_price",
+    "skill": "compare",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the price of the cheapest book in the Music category?",
+    "expected": 12.36
+  },
+  {
+    "id": "music_book_count",
+    "skill": "count",
+    "type": "number",
+    "task": "On books.toscrape.com, how many books are in the Music category?",
+    "expected": 13
+  },
+  {
+    "id": "music_most_expensive_title",
+    "skill": "compare",
+    "type": "text",
+    "task": "On books.toscrape.com, what is the title of the most expensive book in the Music category?",
+    "expected": "our band could be your life"
+  },
+  {
+    "id": "music_first_book_rating",
+    "skill": "visual",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the star rating (1 to 5) of the book 'Rip it Up and Start Again'?",
+    "expected": 5
+  },
+  {
+    "id": "mystery_cheapest_price",
+    "skill": "compare",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the price of the cheapest book in the Mystery category?",
+    "expected": 10.69
+  },
+  {
+    "id": "mystery_book_count",
+    "skill": "count",
+    "type": "number",
+    "task": "On books.toscrape.com, how many books are in the Mystery category?",
+    "expected": 32
+  },
+  {
+    "id": "mystery_most_expensive_title",
+    "skill": "compare",
+    "type": "text",
+    "task": "On books.toscrape.com, what is the title of the most expensive book in the Mystery category?",
+    "expected": "boar island"
+  },
+  {
+    "id": "mystery_first_book_rating",
+    "skill": "visual",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the star rating (1 to 5) of the book 'Sharp Objects'?",
+    "expected": 4
+  },
+  {
+    "id": "philosophy_cheapest_price",
+    "skill": "compare",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the price of the cheapest book in the Philosophy category?",
+    "expected": 15.94
+  },
+  {
+    "id": "philosophy_book_count",
+    "skill": "count",
+    "type": "number",
+    "task": "On books.toscrape.com, how many books are in the Philosophy category?",
+    "expected": 11
+  },
+  {
+    "id": "philosophy_most_expensive_title",
+    "skill": "compare",
+    "type": "text",
+    "task": "On books.toscrape.com, what is the title of the most expensive book in the Philosophy category?",
+    "expected": "the death of humanity"
+  },
+  {
+    "id": "philosophy_first_book_rating",
+    "skill": "visual",
+    "type": "number",
+    "task": "On books.toscrape.com, what is the star rating (1 to 5) of the book 'Sophie's World'?",
+    "expected": 5
+  }
+]

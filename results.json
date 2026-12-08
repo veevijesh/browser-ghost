@@ -1,0 +1,22 @@
+{
+  "books": [
+    {
+      "title": "The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2)",
+      "price": 23.21,
+      "rating": 1,
+      "url": "https://books.toscrape.com/catalogue/the-road-to-little-dribbling-adventures-of-an-american-in-britain-notes-from-a-small-island-2_277/index.html"
+    },
+    {
+      "title": "1,000 Places to See Before You Die",
+      "price": 26.08,
+      "rating": 5,
+      "url": "https://books.toscrape.com/catalogue/1000-places-to-see-before-you-die_1/index.html"
+    },
+    {
+      "title": "The Great Railway Bazaar",
+      "price": 30.54,
+      "rating": 1,
+      "url": "https://books.toscrape.com/catalogue/the-great-railway-bazaar_446/index.html"
+    }
+  ]
+}

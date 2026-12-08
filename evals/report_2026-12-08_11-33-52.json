@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-08T11:33:52",
+  "model": "gemini-3.5-flash-lite",
+  "pass_rate": 60.0,
+  "avg_steps": 2.0,
+  "avg_seconds": 74.4,
+  "results": [
+    {
+      "id": "cheapest_travel_price",
+      "expected": 23.21,
+      "answer": "£23.21",
+      "passed": true,
+      "steps": 3,
+      "seconds": 72.9,
+      "errors": 0
+    },
+    {
+      "id": "cheapest_travel_title",
+      "expected": "the road to little dribbling",
+      "answer": "The Road to Little Dribbling: Adventures of an American in Britain (Notes From a Small Island #2)",
+      "passed": true,
+      "steps": 5,
+      "seconds": 106.2,
+      "errors": 2
+    },
+    {
+      "id": "price_light_in_attic",
+      "expected": 51.77,
+      "answer": "£51.77",
+      "passed": true,
+      "steps": 2,
+      "seconds": 79.2,
+      "errors": 0
+    },
+    {
+      "id": "rating_sharp_objects",
+      "expected": 4,
+      "answer": null,
+      "passed": false,
+      "steps": 0,
+      "seconds": 64.9,
+      "errors": 1
+    },
+    {
+      "id": "travel_book_count",
+      "expected": 11,
+      "answer": null,
+      "passed": false,
+      "steps": 0,
+      "seconds": 48.6,
+      "errors": 1
+    }
+  ]
+}

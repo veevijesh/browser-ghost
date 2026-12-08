@@ -1,0 +1,268 @@
+{
+  "date": "2026-12-08T13:57:11",
+  "experiment": "baseline",
+  "model": "gemini-3.5-flash-lite",
+  "fallback_model": "gemini-3.1-flash-lite",
+  "pass_rate": 90.0,
+  "passed": 18,
+  "wrong_answers": 1,
+  "crashes": 1,
+  "avg_steps": 3.5,
+  "avg_seconds": 67.3,
+  "by_skill": {
+    "compare": {
+      "passed": 9,
+      "total": 10
+    },
+    "count": {
+      "passed": 5,
+      "total": 5
+    },
+    "visual": {
+      "passed": 4,
+      "total": 5
+    }
+  },
+  "results": [
+    {
+      "id": "travel_cheapest_price",
+      "skill": "compare",
+      "expected": 23.21,
+      "answer": "£23.21",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 40.8,
+      "errors": 0
+    },
+    {
+      "id": "travel_book_count",
+      "skill": "count",
+      "expected": 11,
+      "answer": "11",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 32.0,
+      "errors": 0
+    },
+    {
+      "id": "travel_most_expensive_title",
+      "skill": "compare",
+      "expected": "a year in provence",
+      "answer": "A Year in Provence (Provence #1)",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 43.4,
+      "errors": 0
+    },
+    {
+      "id": "travel_first_book_rating",
+      "skill": "visual",
+      "expected": 2,
+      "answer": "Two",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 6,
+      "seconds": 100.5,
+      "errors": 0
+    },
+    {
+      "id": "poetry_cheapest_price",
+      "skill": "compare",
+      "expected": 14.19,
+      "answer": "£14.19",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 5,
+      "seconds": 193.6,
+      "errors": 1
+    },
+    {
+      "id": "poetry_book_count",
+      "skill": "count",
+      "expected": 19,
+      "answer": "19",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 66.0,
+      "errors": 0
+    },
+    {
+      "id": "poetry_most_expensive_title",
+      "skill": "compare",
+      "expected": "slow states of collapse",
+      "answer": "Slow States of Collapse: Poems",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 4,
+      "seconds": 63.0,
+      "errors": 0
+    },
+    {
+      "id": "poetry_first_book_rating",
+      "skill": "visual",
+      "expected": 3,
+      "answer": "Three",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 2,
+      "seconds": 60.1,
+      "errors": 0
+    },
+    {
+      "id": "music_cheapest_price",
+      "skill": "compare",
+      "expected": 12.36,
+      "answer": null,
+      "passed": false,
+      "crashed": true,
+      "crash_reason": "RuntimeError: connect() timed out after 15s — CDP connection to http://127.0.0.1:59483/ is too slow or unresponsive",
+      "steps": 0,
+      "seconds": 43.4,
+      "errors": 0
+    },
+    {
+      "id": "music_book_count",
+      "skill": "count",
+      "expected": 13,
+      "answer": "13",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 68.2,
+      "errors": 0
+    },
+    {
+      "id": "music_most_expensive_title",
+      "skill": "compare",
+      "expected": "our band could be your life",
+      "answer": "Our Band Could Be Your Life: Scenes from the American Indie Underground, 1981-1991",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 53.5,
+      "errors": 0
+    },
+    {
+      "id": "music_first_book_rating",
+      "skill": "visual",
+      "expected": 5,
+      "answer": "5",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 88.8,
+      "errors": 0
+    },
+    {
+      "id": "mystery_cheapest_price",
+      "skill": "compare",
+      "expected": 10.69,
+      "answer": "£10.69",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 6,
+      "seconds": 85.4,
+      "errors": 0
+    },
+    {
+      "id": "mystery_book_count",
+      "skill": "count",
+      "expected": 32,
+      "answer": "32",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 49.6,
+      "errors": 0
+    },
+    {
+      "id": "mystery_most_expensive_title",
+      "skill": "compare",
+      "expected": "boar island",
+      "answer": "Boar Island (Anna Pigeon #19)",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 4,
+      "seconds": 93.6,
+      "errors": 0
+    },
+    {
+      "id": "mystery_first_book_rating",
+      "skill": "visual",
+      "expected": 4,
+      "answer": "Three",
+      "passed": false,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 2,
+      "seconds": 38.0,
+      "errors": 0
+    },
+    {
+      "id": "philosophy_cheapest_price",
+      "skill": "compare",
+      "expected": 15.94,
+      "answer": "£15.94",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 54.8,
+      "errors": 0
+    },
+    {
+      "id": "philosophy_book_count",
+      "skill": "count",
+      "expected": 11,
+      "answer": "11",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 53.9,
+      "errors": 0
+    },
+    {
+      "id": "philosophy_most_expensive_title",
+      "skill": "compare",
+      "expected": "the death of humanity",
+      "answer": "The Death of Humanity: and the Case for Life",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 3,
+      "seconds": 47.6,
+      "errors": 0
+    },
+    {
+      "id": "philosophy_first_book_rating",
+      "skill": "visual",
+      "expected": 5,
+      "answer": "5",
+      "passed": true,
+      "crashed": false,
+      "crash_reason": null,
+      "steps": 5,
+      "seconds": 46.1,
+      "errors": 0
+    }
+  ]
+}
